@@ -1,0 +1,659 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic -->
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="English" />
+  <meta name="author" content="PRO Appliance Repair Brooklyn" />
+
+  <!-- Title -->
+  <title>PRO Appliance Repair Brooklyn | Expert & Affordable Appliance Repair Service</title>
+
+  <!-- Meta Description -->
+  <meta name="description" content="PRO Appliance Repair Brooklyn provides fast, reliable, and affordable appliance repair services in Brooklyn, NY. We repair refrigerators, washers, dryers, ovens, stoves, dishwashers, and microwaves. Call 929-437-6568 today." />
+
+  <!-- Keywords -->
+  <meta name="keywords" content="appliance repair Brooklyn, appliance repair service Brooklyn NY, refrigerator repair Brooklyn, washer repair Brooklyn, dryer repair Brooklyn, oven repair Brooklyn, dishwasher repair Brooklyn, microwave repair Brooklyn, affordable appliance repair Brooklyn" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PRO Appliance Repair Brooklyn – Trusted Appliance Repair Experts" />
+  <meta property="og:description" content="Fast, reliable & affordable appliance repair service in Brooklyn, NY. Expert repairs for all major household appliances. Call 929-437-6568." />
+  <meta property="og:url" content="http://proappliancerepairbrooklyn.com/" />
+  <meta property="og:image" content="https://www.marsappliances.com/img/guarantee/image.webp" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PRO Appliance Repair Brooklyn" />
+  <meta name="twitter:description" content="Professional appliance repair service in Brooklyn, NY. Refrigerators, washers, dryers, ovens & more repaired fast and affordably." />
+  <meta name="twitter:image" content="https://www.marsappliances.com/img/guarantee/image.webp" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://www.marsappliances.com/img/logo.png" type="image/png" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "PRO Appliance Repair Brooklyn",
+    "url": "http://proappliancerepairbrooklyn.com/",
+    "image": "https://www.marsappliances.com/img/guarantee/image.webp",
+    "telephone": "+1-929-437-6568",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1433-1447 Rockaway Pkwy, Suite 1441",
+      "addressLocality": "Brooklyn",
+      "addressRegion": "NY",
+      "postalCode": "11236",
+      "addressCountry": "US"
+    },
+    "areaServed": "Brooklyn, NY",
+    "openingHours": "Mo-Su 00:00-23:59"
+  }
+  </script>
+
+  <!-- Custom Styles -->
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .brand { color:#00a3d7; }
+    .brand-bg { background:#00a3d7; }
+    .brand-bg-dark { background:#0284b1; }
+    .animate-fade {
+      animation: fade 0.8s ease-out both;
+    }
+    @keyframes fade {
+      from { opacity:0; transform: translateY(8px); }
+      to { opacity:1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+
+
+
+<body class="bg-slate-50 text-slate-800">
+  <!-- Header -->
+  <header class="bg-white/90 backdrop-blur shadow-sm fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+
+
+<!-- Logo and Site Name -->
+<a href="#home" class="flex items-center gap-3">
+  <img src="https://www.marsappliances.com/img/logo.png" 
+       alt="Logo" 
+       class="h-10 w-auto object-contain" />
+
+  <span class="font-extrabold tracking-tight text-slate-900 text-xl">PRO Appliance Repair Brooklyn<span class="brand"></span>
+  </span>
+</a>
+
+<nav class="hidden md:flex items-center gap-8 font-semibold">
+  <a href="#about" class="hover:text-sky-600">About</a>
+  <a href="#services" class="hover:text-sky-600">Services</a>
+  <a href="#why" class="hover:text-sky-600">Why Us</a>
+  <a href="#gallery" class="hover:text-sky-600">Gallery</a>
+  <a href="#contact" class="hover:text-sky-600">Contact</a>
+</nav>
+<div class="hidden md:flex items-center gap-3">
+  <a href="tel:+19294376568" class="brand-bg text-white font-bold py-2 px-4 rounded-full hover:brand-bg-dark transition">Call 929-437-6568</a>
+</div>
+<button class="md:hidden" id="menuBtn" aria-label="Open menu">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-slate-700"><path d="M3.75 5.25h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Z"/></svg>
+</button>
+
+<div id="mobileMenu" class="md:hidden hidden border-t border-slate-100">
+  <nav class="px-4 py-3 grid gap-3 bg-white">
+    <a href="#about" class="py-2">About</a>
+    <a href="#services" class="py-2">Services</a>
+    <a href="#why" class="py-2">Why Us</a>
+    <a href="#gallery" class="py-2">Gallery</a>
+    <a href="#contact" class="py-2">Contact</a>
+  </nav>
+</div>
+
+    </div>
+  </header>
+
+  <main class="pt-24 md:pt-28">
+    <!-- Hero -->
+<section class="relative overflow-hidden">
+  
+  <!-- Background Image -->
+  <div 
+    class="absolute inset-0 bg-cover bg-center"
+    style="background-image: url('https://www.marsappliances.com/img/guarantee/image.webp'); 
+           filter: blur(1px); 
+           transform: scale(1.03);">
+  </div>
+
+  <!-- Soft Transparent Overlay -->
+  <div class="absolute inset-0 bg-sky-900/40"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 text-center text-white">
+    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight animate-fade">
+      PRO Appliance Repair Brooklyn – Expert & Affordable Appliance Repair Service
+    </h1>
+
+    <p class="mt-4 text-lg md:text-xl max-w-3xl mx-auto opacity-95">
+   Fast, Reliable & Affordable Appliance Repairs You Can Trust
+    </p>
+
+    <div class="mt-8 flex items-center justify-center gap-4">
+      <a href="#services" class="bg-white text-sky-700 font-bold py-3 px-6 rounded-full hover:bg-slate-100 transition">Our Services</a>
+      <a href="tel:+19294376568" class="brand-bg text-white font-bold py-3 px-6 rounded-full hover:brand-bg-dark transition">Call Now</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- About PRO Appliance Repair Brooklyn -->
+<section id="about" class="py-16 md:py-24 bg-gray-50">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <h2 class="text-3xl md:text-4xl font-extrabold brand text-center mb-12">
+      About PRO Appliance Repair Brooklyn
+    </h2>
+
+    <!-- Box / Card -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+
+      <!-- Image -->
+      <div class="w-full">
+        <img 
+          src="https://www.marsappliances.com/img/faq/image.png"
+          alt="Professional Appliance Repair Service in Brooklyn"
+          class="w-full h-auto object-cover">
+      </div>
+
+      <!-- Content -->
+      <div class="p-6 md:p-10 text-lg text-slate-600 space-y-6">
+
+        <h3 class="text-2xl font-bold brand">
+          PRO Appliance Repair Brooklyn – Expert & Affordable Appliance Repair Service
+        </h3>
+
+        <p>
+          <strong>PRO Appliance Repair Brooklyn</strong> is a reliable and professional 
+          <strong>appliance repair service in Brooklyn, NY</strong>, dedicated to helping homeowners
+          keep their essential appliances running efficiently. Our team focuses on accurate
+          diagnostics and long-lasting repair solutions for all major household appliances.
+        </p>
+
+        <p>
+          We provide dependable appliance repair services backed by experienced technicians,
+          fair pricing, and prompt response times. Whether it’s a refrigerator not cooling,
+          a washer leaking, or an oven not heating, we approach every job with professionalism
+          and attention to detail.
+        </p>
+
+        <p>
+          Our mission is to deliver fast, affordable, and trustworthy appliance repairs while
+          building long-term relationships with our customers across Brooklyn and nearby areas.
+        </p>
+
+        <!-- Contact Info -->
+        <div class="pt-4 border-t">
+          <p>
+            📍 <strong>Address:</strong> 1433–1447 Rockaway Pkwy, Suite 1441, Brooklyn, NY 11236<br>
+            ☎️ <strong>Phone:</strong>
+            <a href="tel:19294376568" class="text-blue-600 hover:underline">929-437-6568</a><br>
+            🌐 <strong>Website:</strong>
+            <a href="http://proappliancerepairbrooklyn.com/" target="_blank" class="text-blue-600 hover:underline">
+              proappliancerepairbrooklyn.com
+            </a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- Services -->
+<section id="services" class="py-16 md:py-24 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">
+      Professional Appliance Repair Services in Brooklyn, NY
+    </h2>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+
+      <!-- 1. Refrigerator Repair -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+        <div class="bg-slate-50">
+          <img src="https://www.marsappliances.com/img/main/refrigerator.webp" 
+               alt="Refrigerator Repair Service Brooklyn" 
+               class="w-full h-64 object-contain p-4">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-4 text-center">Refrigerator Repair Service</h3>
+          <p class="text-slate-600 leading-relaxed">
+            A malfunctioning refrigerator can quickly lead to food spoilage and inconvenience. At 
+            <strong>PRO Appliance Repair Brooklyn</strong>, we specialize in diagnosing and repairing all types of 
+            refrigerator issues including cooling problems, leaks, ice maker failures, loud noises, and thermostat 
+            malfunctions.
+            <br><br>
+            Our technicians service top-freezer, bottom-freezer, side-by-side, and French door refrigerators from all 
+            major brands. We focus on fast response times and long-lasting repairs to restore proper temperature control 
+            and keep your food fresh and safe.
+          </p>
+        </div>
+      </div>
+
+      <!-- 2. Washer Repair -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+        <div class="bg-slate-50">
+          <img src="https://www.marsappliances.com/img/main/washer.webp" 
+               alt="Washer Repair Service Brooklyn" 
+               class="w-full h-64 object-contain p-4">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-4 text-center">Washing Machine Repair</h3>
+          <p class="text-slate-600 leading-relaxed">
+            When your washing machine stops working properly, laundry piles up fast. Our washer repair service covers 
+            common problems such as water not draining, excessive vibration, spin cycle failure, error codes, and leaks.
+            <br><br>
+            We repair both top-load and front-load washers with precision and care. Our goal is to restore smooth, 
+            efficient operation while helping you avoid the cost of premature appliance replacement.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3. Dryer Repair -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+        <div class="bg-slate-50">
+          <img src="https://www.marsappliances.com/img/main/dryer.webp" 
+               alt="Dryer Repair Service Brooklyn" 
+               class="w-full h-64 object-contain p-4">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-4 text-center">Dryer Repair Service</h3>
+          <p class="text-slate-600 leading-relaxed">
+            A dryer that doesn’t heat or takes too long to dry clothes wastes time and energy. We provide expert dryer 
+            repair services for issues such as no heat, overheating, drum not turning, strange noises, and airflow 
+            problems.
+            <br><br>
+            Our technicians work on electric and gas dryers, ensuring safe operation and improved drying efficiency. 
+            Proper dryer repairs help reduce energy bills and extend the life of your appliance.
+          </p>
+        </div>
+      </div>
+
+      <!-- 4. Oven & Stove Repair -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+        <div class="bg-slate-50">
+          <img src="https://www.marsappliances.com/img/main/oven.webp" 
+               alt="Oven and Stove Repair Brooklyn" 
+               class="w-full h-64 object-contain p-4">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-4 text-center">Oven & Stove Repair</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Cooking appliances play a major role in daily routines. Our oven and stove repair service addresses heating 
+            issues, ignition failures, faulty burners, temperature inconsistencies, and control panel problems.
+            <br><br>
+            Whether you have a gas or electric unit, we deliver precise repairs that restore safe and consistent 
+            cooking performance, allowing you to prepare meals without interruption.
+          </p>
+        </div>
+      </div>
+
+      <!-- 5. Dishwasher Repair -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+        <div class="bg-slate-50">
+          <img src="https://www.marsappliances.com/img/main/dishwasher.webp" 
+               alt="Dishwasher Repair Service Brooklyn" 
+               class="w-full h-64 object-contain p-4">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-4 text-center">Dishwasher Repair Service</h3>
+          <p class="text-slate-600 leading-relaxed">
+            A dishwasher that leaves dishes dirty or leaks water can be frustrating. We repair drainage issues, spray 
+            arm failures, door seal leaks, control malfunctions, and poor cleaning performance.
+            <br><br>
+            Our professional dishwasher repair service ensures your unit operates efficiently, saving water, energy, 
+            and time while delivering spotless results after every cycle.
+          </p>
+        </div>
+      </div>
+
+      <!-- 6. Microwave Repair -->
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+        <div class="bg-slate-50">
+          <img src="https://www.marsappliances.com/img/advantages/image.webp" 
+               alt="Microwave Repair Service Brooklyn" 
+               class="w-full h-64 object-contain p-4">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-4 text-center">Microwave Repair Service</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Microwaves are essential for quick meals and daily convenience. Our microwave repair service covers issues 
+            such as no heating, turntable problems, door switch failures, unusual noises, and electrical faults.
+            <br><br>
+            We ensure safe and reliable repairs so your microwave functions efficiently and meets everyday cooking 
+            needs without interruption.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Why Choose Us -->
+<section id="why" class="py-16 md:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">
+      Why Choose PRO Appliance Repair Brooklyn?
+    </h2>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- 1 -->
+      <div class="bg-slate-50 rounded-2xl shadow p-6 text-center">
+        <h4 class="font-bold text-lg mb-3">Experienced Appliance Repair Professionals</h4>
+        <p class="text-slate-600">
+          Our team consists of skilled and knowledgeable appliance repair technicians with hands-on
+          experience working on all major household appliances. From accurate diagnostics to precise
+          repairs, every job is handled with professionalism and attention to detail to ensure
+          dependable, long-lasting results.
+        </p>
+      </div>
+
+      <!-- 2 -->
+      <div class="bg-slate-50 rounded-2xl shadow p-6 text-center">
+        <h4 class="font-bold text-lg mb-3">Fast Response & Reliable Service</h4>
+        <p class="text-slate-600">
+          We understand how disruptive a broken appliance can be. That’s why we focus on prompt
+          response times and efficient service. Our technicians arrive on time, fully prepared to
+          identify the problem and complete most repairs in a single visit whenever possible.
+        </p>
+      </div>
+
+      <!-- 3 -->
+      <div class="bg-slate-50 rounded-2xl shadow p-6 text-center">
+        <h4 class="font-bold text-lg mb-3">Affordable Pricing With No Hidden Costs</h4>
+        <p class="text-slate-600">
+          We believe quality appliance repair should be accessible and affordable. Our pricing is
+          clear and transparent, with no surprise charges. You’ll receive honest recommendations
+          and cost-effective solutions designed to fit your budget.
+        </p>
+      </div>
+
+      <!-- 4 -->
+      <div class="bg-slate-50 rounded-2xl shadow p-6 text-center">
+        <h4 class="font-bold text-lg mb-3">Repairs for All Major Appliance Brands</h4>
+        <p class="text-slate-600">
+          Whether your appliance is new or old, we have the expertise to repair it. We service a
+          wide range of major brands and models, ensuring your refrigerator, washer, dryer, oven,
+          dishwasher, or microwave receives proper care and professional attention.
+        </p>
+      </div>
+
+      <!-- 5 -->
+      <div class="bg-slate-50 rounded-2xl shadow p-6 text-center">
+        <h4 class="font-bold text-lg mb-3">Customer Satisfaction Comes First</h4>
+        <p class="text-slate-600">
+          Our reputation is built on trust and satisfied customers across Brooklyn. We take the
+          time to explain the issue, answer your questions, and make sure you feel confident in the
+          repair process. Your comfort and peace of mind matter to us.
+        </p>
+      </div>
+
+      <!-- 6 -->
+      <div class="bg-slate-50 rounded-2xl shadow p-6 text-center">
+        <h4 class="font-bold text-lg mb-3">Local Brooklyn Appliance Repair Experts</h4>
+        <p class="text-slate-600">
+          As a locally focused appliance repair service, we understand the needs of Brooklyn
+          homeowners. Our local presence allows us to provide faster service, personalized support,
+          and dependable appliance repairs you can count on whenever you need assistance.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- Gallery Section -->
+<section id="gallery" class="py-16 md:py-24 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">
+      Our Work
+    </h2>
+
+    <p class="text-center text-lg text-slate-700 mb-10">
+      Service highlights from our team.
+    </p>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+      <!-- Image 1 -->
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://www.marsappliances.com/img/faq/image.png" alt="Refrigerator Repair" class="w-full h-auto object-cover">
+      </div>
+
+      <!-- Image 2 -->
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://www.marsappliances.com/img/book/image.webp" alt="Washer Repair" class="w-full h-auto object-cover">
+      </div>
+
+      <!-- Image 3 -->
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://www.marsappliances.com/img/online/image.webp" alt="Dryer Repair" class="w-full h-auto object-cover">
+      </div>
+
+      <!-- Image 4 -->
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://www.marsappliances.com/img/guarantee/image.webp" alt="Oven and Stove Repair" class="w-full h-auto object-cover">
+      </div>
+
+      <!-- Image 5 -->
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://www.marsappliances.com/img/advantages/image.webp" alt="Dishwasher Repair" class="w-full h-auto object-cover">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- FAQ Section -->
+<section id="faq" class="py-16 md:py-24 bg-slate-50">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-10 brand">
+      Frequently Asked Questions
+    </h2>
+
+    <div class="space-y-4">
+
+      <!-- FAQ Item -->
+      <div class="bg-white rounded-2xl shadow p-5 cursor-pointer faq-item">
+        <h3 class="font-bold text-lg text-sky-600 faq-question">What appliances do you repair?</h3>
+        <p class="text-slate-700 faq-answer hidden">
+          We repair refrigerators, washers, dryers, ovens, stoves, dishwashers, and microwaves.
+        </p>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="bg-white rounded-2xl shadow p-5 cursor-pointer faq-item">
+        <h3 class="font-bold text-lg text-sky-600 faq-question">Do you service all brands?</h3>
+        <p class="text-slate-700 faq-answer hidden">
+          Yes, our technicians are trained to service all major appliance brands reliably.
+        </p>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="bg-white rounded-2xl shadow p-5 cursor-pointer faq-item">
+        <h3 class="font-bold text-lg text-sky-600 faq-question">How fast can you repair my appliance?</h3>
+        <p class="text-slate-700 faq-answer hidden">
+          Most repairs are completed within 1–2 days depending on parts availability.
+        </p>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="bg-white rounded-2xl shadow p-5 cursor-pointer faq-item">
+        <h3 class="font-bold text-lg text-sky-600 faq-question">Are your technicians certified?</h3>
+        <p class="text-slate-700 faq-answer hidden">
+          Yes, all our technicians are certified, experienced, and professional.
+        </p>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="bg-white rounded-2xl shadow p-5 cursor-pointer faq-item">
+        <h3 class="font-bold text-lg text-sky-600 faq-question">How can I schedule a service?</h3>
+        <p class="text-slate-700 faq-answer hidden">
+          Call us at <strong>929-437-6568</strong> or visit our website to book an appointment online.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FAQ Toggle Script -->
+<script>
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.addEventListener('click', () => {
+      const answer = item.querySelector('.faq-answer');
+      answer.classList.toggle('hidden');
+    });
+  });
+</script>
+
+
+
+
+
+ <!-- Contact -->
+<section id="contact" class="py-16 md:py-24 bg-slate-50">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="bg-white rounded-2xl shadow p-10 space-y-8">
+
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-6 brand">Contact Us</h2>
+
+      <p class="text-lg text-slate-700 text-center mb-6">
+        Get in touch with <strong>PRO Appliance Repair Brooklyn</strong> — your trusted appliance repair specialists in <strong>Brooklyn, NY</strong>.  
+        We repair refrigerators, washers, dryers, ovens, stoves, dishwashers, and microwaves quickly and affordably.
+      </p>
+
+      <ul class="text-lg text-slate-700 space-y-2 text-center mb-6">
+        <li><strong>Address:</strong> 1433-1447 Rockaway Pkwy suite 1441, Brooklyn, NY 11236</li>
+        <li><strong>Phone:</strong> <a href="tel:9294376568" class="text-sky-600 hover:underline">929-437-6568</a></li>
+        <li><strong>Website:</strong> <a href="http://proappliancerepairbrooklyn.com/" class="text-sky-600 hover:underline" target="_blank">proappliancerepairbrooklyn.com</a></li>
+        <li><strong>Hours:</strong> Mon–Sun 24/7</li>
+        <li><strong>Payment Methods:</strong> Cash | Check | All Major Credit Cards</li>
+      </ul>
+
+      <p class="text-slate-700 text-center">
+        Need service or have questions? Call us today or book online — we provide fast, reliable, and affordable appliance repairs you can trust.
+      </p>
+
+      <!-- Map -->
+      <div class="rounded-2xl shadow overflow-hidden mt-8">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3027.3079018602116!2d-73.9019836!3d40.6451427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x56c66338378e3565%3A0x851bf8e61d6c9cf7!2sPRO%20Appliance%20Repair%20Brooklyn!5e0!3m2!1sen!2s!4v1765977800704!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- Related Searches -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h3 class="text-2xl font-bold text-center mb-8 brand">Related Searches</h3>
+    
+    <ul class="flex flex-wrap justify-center gap-3 text-slate-700 text-sm md:text-base">
+
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">appliance repair service</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">best appliance repair service</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">affordable appliance repair service</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">appliance repair service near me</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">professional appliance repair</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">best professional appliance repair</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">expert appliance repair</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">professional appliance technicians</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">professional appliance technicians near me</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">best expert appliance repair</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">appliance repair company</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">affordable appliance repair company</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">appliance repair service</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">best appliance repair service</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">speedy appliance technicians</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">speedy appliance technicians near me</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">local appliance repair</li>
+      <li class="px-3 py-1 rounded-full bg-slate-100 shadow">best local appliance repair</li>
+
+    </ul>
+  </div>
+</section>
+
+
+  </main>
+
+<!-- Footer -->
+<footer class="bg-slate-900 text-slate-300 py-6 text-center text-sm">
+  <p>&copy; <span id="year"></span> PRO Appliance Repair Brooklyn. All Rights Reserved.</p>
+  <p>
+    <a href="tel:+12012555584" class="text-sky-400 hover:underline">201-255-5584</a> | 
+    <a href="https://airductcleaningparamus.com" class="text-sky-400 hover:underline" target="_blank">
+      proappliancerepairbrooklyn.com
+    </a>
+  </p>
+</footer>
+
+
+
+
+  <!-- Script -->
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
